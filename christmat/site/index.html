@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cutting Through the Holiday Noise — Festive Utility</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-cozy">
+  <header class="site-header">
+    <div class="container">
+      <h1>Cutting Through the Holiday Noise</h1>
+      <p class="subtitle">Designs that captivate and convert — versatile, fast, and built to scale.</p>
+      <div class="controls">
+        <button id="toggleTheme">Switch to Modern</button>
+        <a class="btn primary" href="#contact">Get a Campaign Estimate</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="lead">
+      <h2>The Strategy: Festive utility</h2>
+      <p>We build seasonal systems — two visual directions (Cozy Traditional &amp; Sleek Modern), a tokenized component library, and export presets for 10+ platforms. Focused on clear CTAs, urgency, and measurable A/B tests.</p>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Versatility</h3>
+        <p>Toggleable visual directions, component-driven layouts, and audience variants so the same campaign speaks to different buyers.</p>
+      </article>
+      <article>
+        <h3>Speed &amp; Scalability</h3>
+        <p>Tokenized master files and batch-export presets get you platform-ready assets in minutes, not days.</p>
+      </article>
+      <article>
+        <h3>Conversion Focus</h3>
+        <p>Single primary CTA per layout, microcopy for shipping/cutoff, proof modules, and an A/B testing roadmap to optimize ROI.</p>
+      </article>
+    </section>
+
+    <section class="deliverables">
+      <h2>Deliverables</h2>
+      <ul>
+        <li>Campaign master pack (Cozy &amp; Modern)</li>
+        <li>Platform-ready asset set for 10 channels</li>
+        <li>Design tokens &amp; component guide</li>
+        <li>Copy swipe file &amp; testing plan</li>
+      </ul>
+    </section>
+
+    <section class="links">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="../strategy.md">View strategy.md</a></li>
+        <li><a href="../10-platform-checklist.md">10-platform checklist</a></li>
+        <li><a href="../case-study-template.md">Case study template</a></li>
+        <li><a href="../asset-specs.md">Asset specs</a></li>
+        <li><a href="../production-timeline.md">Production timeline</a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Ready to cut through the noise?</h2>
+      <p>Contact to get a campaign estimate or request the export-ready asset pack.</p>
+      <p class="small">You can download the markdown docs in the `christmat/` folder or commit/push this site to GitHub for quick hosting on GitHub Pages.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Your Name — Festive utility</div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('toggleTheme');
+    btn.addEventListener('click', ()=>{
+      const body = document.body;
+      if(body.classList.contains('theme-cozy')){
+        body.classList.remove('theme-cozy');
+        body.classList.add('theme-modern');
+        btn.textContent = 'Switch to Cozy';
+      } else {
+        body.classList.remove('theme-modern');
+        body.classList.add('theme-cozy');
+        btn.textContent = 'Switch to Modern';
+      }
+    });
+  </script>
+</body>
+</html>

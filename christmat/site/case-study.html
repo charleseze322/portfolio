@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Case Study — Holiday Campaign</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-cozy">
+  <div class="container">
+    <a href="index.html">← Back</a>
+    <header style="text-align:center;margin-top:18px">
+      <h1>Holiday Campaign — Cozy vs Modern</h1>
+      <p class="subtitle">A convertible case study showing two visual directions and measurable results.</p>
+    </header>
+
+    <section style="display:flex;gap:18px;flex-wrap:wrap;margin-top:22px">
+      <div style="flex:1;min-width:260px">
+        <h2>Challenge</h2>
+        <p>Cut through market noise and improve CTR for holiday product bundles while supporting in-store and digital channels.</p>
+
+        <h3>Goal</h3>
+        <p>Increase CTR by 20% and reduce CPA by 15% during the 2-week campaign window.</p>
+
+        <h3>Approach</h3>
+        <ul>
+          <li>Two master directions: Cozy Traditional and Sleek Modern</li>
+          <li>Tokenized styles and component library</li>
+          <li>Batch export for 10+ platform presets</li>
+        </ul>
+      </div>
+
+      <div style="flex:1;min-width:260px">
+        <h2>Execution</h2>
+        <p>Master hero, CTA module, promo badge, and testimonial block built and exported across channels. Two creatives A/B tested per channel.</p>
+
+        <h3>Results</h3>
+        <p><strong>+28%</strong> CTR (winner: Cozy hero with countdown) — <strong>-12%</strong> CPA after reallocating spend to winning creative.</p>
+
+        <h3>Download</h3>
+        <p><a href="../asset-specs.md">Asset specs</a> &middot; <a href="gallery.html">View exported assets</a></p>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2>Toggle Visuals</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <iframe src="index.html" style="flex:1;min-width:260px;height:360px;border:1px solid rgba(0,0,0,0.06);border-radius:8px"></iframe>
+        <iframe src="index.html" style="flex:1;min-width:260px;height:360px;border:1px solid rgba(0,0,0,0.06);border-radius:8px" id="modernIframe"></iframe>
+      </div>
+      <p class="small">Use the site toggle to preview Cozy vs Modern. In a full production handoff these would be high-fidelity Figma frames and export-ready PNGs/SVGs.</p>
+    </section>
+
+  </div>
+
+  <script>
+    // Set second iframe to modern theme after a short delay
+    setTimeout(()=>{
+      const iframe = document.getElementById('modernIframe');
+      try{
+        iframe.contentWindow.document.body.classList.remove('theme-cozy');
+        iframe.contentWindow.document.body.classList.add('theme-modern');
+      }catch(e){/* cross-origin may block in some contexts */}
+    },400);
+  </script>
+</body>
+</html>

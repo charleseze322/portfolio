@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <circle cx="60" cy="60" r="56" fill="#fff" stroke="#b0332a" stroke-width="6" />
+  <text x="50%" y="54%" text-anchor="middle" font-size="16" fill="#b0332a" font-family="Verdana">20% OFF</text>
+  <text x="50%" y="74%" text-anchor="middle" font-size="10" fill="#6b7280">Holiday</text>
+</svg>

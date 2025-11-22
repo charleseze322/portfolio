@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="720" height="360">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#fffaf6"/>
+      <stop offset="100%" stop-color="#ffe7e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+  <text x="50%" y="50%" text-anchor="middle" font-size="48" fill="#b0332a" font-family="Arial">Holiday Hero Placeholder</text>
+</svg>
